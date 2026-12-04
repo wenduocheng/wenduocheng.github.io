@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img">
+<circle cx="60" cy="60" r="40" fill="none" stroke="#9db8de" stroke-width="2.5" stroke-dasharray="5 5"/>
+<path d="M-4.5 -5 L5 0 L-4.5 5 Z" fill="#3a7bd5" transform="translate(94.6 40.0) rotate(60)"/>
+<path d="M-4.5 -5 L5 0 L-4.5 5 Z" fill="#3a7bd5" transform="translate(60.0 100.0) rotate(180)"/>
+<path d="M-4.5 -5 L5 0 L-4.5 5 Z" fill="#3a7bd5" transform="translate(25.4 40.0) rotate(300)"/>
+<path d="M53 40 V54 L41 78 Q38 86 47 86 H73 Q82 86 79 78 L67 54 V40" fill="#fff" stroke="#1f3b68" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M46.5 67 H73.5 L79 78 Q82 86 73 86 H47 Q38 86 41 78 Z" fill="#3a7bd5" opacity="0.85"/>
+<line x1="50" y1="40" x2="70" y2="40" stroke="#1f3b68" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="55" cy="76" r="2.2" fill="#fff" opacity="0.9"/>
+<circle cx="64" cy="72" r="1.6" fill="#fff" opacity="0.9"/>
+<circle cx="68" cy="79" r="2.6" fill="#fff" opacity="0.9"/>
+<circle cx="60" cy="61" r="1.6" fill="#9db8de"/>
+<circle cx="63" cy="54" r="1.2" fill="#9db8de"/>
+<g transform="translate(60.0 20.0)"><line x1="0" y1="-10" x2="0" y2="-14" stroke="#1f3b68" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="-15" r="1.8" fill="#1f3b68"/><rect x="-10" y="-10" width="20" height="18" rx="6" fill="#f2994a" stroke="#fff" stroke-width="2"/><circle cx="-4" cy="-1.5" r="2" fill="#fff"/><circle cx="4" cy="-1.5" r="2" fill="#fff"/><path d="M-3 3.5 Q0 5.5 3 3.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(94.6 80.0)"><line x1="0" y1="-10" x2="0" y2="-14" stroke="#1f3b68" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="-15" r="1.8" fill="#1f3b68"/><rect x="-10" y="-10" width="20" height="18" rx="6" fill="#e86a92" stroke="#fff" stroke-width="2"/><circle cx="-4" cy="-1.5" r="2" fill="#fff"/><circle cx="4" cy="-1.5" r="2" fill="#fff"/><path d="M-3 3.5 Q0 5.5 3 3.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(25.4 80.0)"><line x1="0" y1="-10" x2="0" y2="-14" stroke="#1f3b68" stroke-width="1.8" stroke-linecap="round"/><circle cx="0" cy="-15" r="1.8" fill="#1f3b68"/><rect x="-10" y="-10" width="20" height="18" rx="6" fill="#5bb98c" stroke="#fff" stroke-width="2"/><circle cx="-4" cy="-1.5" r="2" fill="#fff"/><circle cx="4" cy="-1.5" r="2" fill="#fff"/><path d="M-3 3.5 Q0 5.5 3 3.5" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</svg>
