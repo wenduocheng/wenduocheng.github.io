@@ -79,7 +79,7 @@ My current research interests lie in applying AI to accelerate biological discov
 
 
 
-# News
+# News {#news}
 
 <div class="news-scroll" markdown="1">
 
@@ -377,7 +377,7 @@ My current research interests lie in applying AI to accelerate biological discov
 }
 </style>
 
-# Selected Publications
+# Selected Publications {#publications}
 
 A full list of publications is available [here](https://scholar.google.com/citations?user=zXicNrUAAAAJ&hl=en&inst=3203679203499159833). († equal contribution; * core contributor.)
 
@@ -773,7 +773,7 @@ A full list of publications is available [here](https://scholar.google.com/citat
 - RNA-sequencing and Mathematical Modeling Identify Suite of Light-Sensitive Circadian Genes in an Orb-Web Weaving Spider. Research Square, 2021. https://doi.org/10.21203/rs.3.rs-1036447/v1
 -->
 
-# Education
+# Education {#education}
 
 <div class="cv-section" markdown="0">
 
@@ -801,7 +801,7 @@ A full list of publications is available [here](https://scholar.google.com/citat
 
 </div>
 
-# Experience
+# Experience {#experience}
 
 <div class="tl-container" id="exp-timeline" markdown="0">
 
@@ -989,7 +989,7 @@ A full list of publications is available [here](https://scholar.google.com/citat
   padding: 1rem 1.1rem;
   border: 1px solid #e6ebf2;
   border-radius: 10px;
-  background: radial-gradient(circle at 2.4rem 2rem, rgba(58, 123, 213, 0.08) 0, transparent 7rem), #fff;
+  background: radial-gradient(circle at 3.6rem 50%, rgba(58, 123, 213, 0.08) 0, transparent 7rem), #fff;
   box-shadow: 0 4px 16px rgba(36, 36, 36, 0.04);
   transition: transform 0.24s ease, box-shadow 0.24s ease;
 }
@@ -1005,13 +1005,13 @@ A full list of publications is available [here](https://scholar.google.com/citat
 .tl-item.is-current .tl-card { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(36, 36, 36, 0.09); }
 .tl-logo {
   flex: 0 0 auto;
-  width: 3.8rem;
-  height: 2.6rem;
+  align-self: center;
+  width: 5rem;
+  height: 3.6rem;
   display: grid;
   place-items: center;
-  margin-top: 0.1rem;
 }
-.tl-logo img { display: block; width: auto; height: auto; max-width: 3.8rem; max-height: 2.6rem; object-fit: contain; }
+.tl-logo img { display: block; width: auto; height: auto; max-width: 5rem; max-height: 3.6rem; object-fit: contain; }
 .tl-body { flex: 1 1 auto; min-width: 0; }
 .tl-header { display: flex; justify-content: space-between; gap: 1rem; }
 .tl-org { font-size: 1.02em; font-weight: 700; line-height: 1.35; }
@@ -1039,7 +1039,8 @@ A full list of publications is available [here](https://scholar.google.com/citat
   .tl-card::before { width: 1.1rem; }
   .tl-year { left: -4.4rem; width: 2.6rem; height: 1.4rem; font-size: 0.62rem; }
   .tl-card { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
-  .tl-logo { place-items: center start; }
+  .tl-logo { align-self: flex-start; place-items: center start; width: 4.2rem; height: 3rem; }
+  .tl-logo img { max-width: 4.2rem; max-height: 3rem; }
   .tl-body { align-self: stretch; width: 100%; }
   .tl-header { flex-direction: column; gap: 0.3rem; }
   .tl-period { text-align: left; }
