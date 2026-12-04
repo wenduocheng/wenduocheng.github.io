@@ -47,7 +47,7 @@ My current research interests lie in applying AI to accelerate biological discov
 </div>
 
 <style>
-.rd-list { display: grid; gap: 0.9em; margin: 0.8em 0 1.6em; }
+.rd-list { display: grid; gap: 0.9em; margin: 0.8em 0 1.6em; max-width: 75ch; } /* match the theme's paragraph width */
 .rd-item { display: flex; align-items: center; gap: 1.1em; }
 .rd-pic {
   flex: 0 0 92px;
